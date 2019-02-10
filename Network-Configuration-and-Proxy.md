@@ -1,7 +1,7 @@
 > Written for EFB Telegram Master 2.0.0b18
 
 ## Network configuration: timeout tweaks
-> This chapter is adopted from [Python Telegram Bot wiki][timeout], licensed under CC-BY 2.0.
+> This chapter is adopted from [Python Telegram Bot wiki][timeout], licensed under CC-BY 3.0.
 
 `ptb` performs HTTPS requests using `urllib3`. `urllib3` provides control over `connect_timeout` & `read_timeout`. `urllib3` does not separate between what would be considered read & write timeout, so `read_timeout` serves for both. The defaults chosen for each of these parameters is 5 seconds.
 
@@ -20,7 +20,7 @@ request_kwargs:
 ```
 
 ## Run ETM behind a proxy
-> This chapter is adopted from [Python Telegram Bot wiki][proxy], licensed under CC-BY 2.0.
+> This chapter is adopted from [Python Telegram Bot wiki][proxy], licensed under CC-BY 3.0.
 
 You can appoint proxy specifically for ETM without affecting other channels running in together in the same EFB instance.
 This can also be done by adjusting values `request_kwargs` section in ETM's `config.yaml`.
