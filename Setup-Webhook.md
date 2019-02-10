@@ -14,7 +14,7 @@ methods.
 To enable webhook in ETM, simply add a `webhook` section in the end of `config.yaml`.
 
 ## Examples
-The following examples are adopted from [Python Telegram Bot wiki][ptbwiki], licensed under CC-BY 2.0.
+The following examples are adopted from [Python Telegram Bot wiki][ptbwiki], licensed under CC-BY 3.0.
 
 ### Integrated webhook server
 If the bot is configured like this in Python...
