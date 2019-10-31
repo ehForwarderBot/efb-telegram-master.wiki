@@ -39,7 +39,7 @@ In the case that ETM has to reject message, it can only inform the user by reply
 The message might not be delivered due to multiple reasons, probably due to rejection of middleware, slave channel, or failure of delivery to the remote IM. When ETM detects such exception, it will try to inform the user via a reply. (see 2.2.3 for failure case)
 
 ### 2.2.1. Deliver message to ETM
-As this portion is should be taken care by the framework, middlewares and slave channels, ETM would not, and should not be aware of any missing messages.
+As this portion should be taken care by the framework, middlewares and slave channels, ETM would not, and should not be aware of any missing messages.
 
 This is just listed here for completeness.
 
