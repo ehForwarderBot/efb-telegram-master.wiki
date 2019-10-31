@@ -48,10 +48,10 @@ Usually when an unsupported message is received by ETM, it would be delivered in
 
 ### 2.2.3. Sending message to Telegram (incl. any error messages)
 This is another crucial scenario in the entire message process. It is (almost) the only way that ETM can pass information to the user. However, ETM cannot do much on this situation other than just retry.
-1. **Retry a fixed number of time**  
+1. **Retry for a fixed number of times**  
    This would not work in some cases. As in the case of internet disruption, all of the consecutive requests would fail until giving up, leading to a misdelivery.
 2. **Retry indefinitely**  
-   This would work in some cases. However, some users have reported that the same message was flooding when this "retry indefinitely" is used. This is potentially caused by incomplete response from the server, which has resulted in the detection of failure.
+   This would work in some cases. However, some users have reported that the same message was flooded to him when "retry indefinitely" strategy is used. This is potentially caused by incomplete response from the server, which has resulted in a detection of failure, despite the message is successfully sent to the server. Furthermore, there is no API from Telegram that can allow a bot to double-check if a previous message is successfully sent.
 
 ---
 
