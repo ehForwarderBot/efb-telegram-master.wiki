@@ -20,7 +20,7 @@ Similar to 1.1.1., a receipt-based mechanism can be implemented to notifications
 Even if the notification is delivered without receipt, and missed, the user may still open the app and see the message when message queues are refreshed.
 
 ### 1.2.2. Retrieve message
-This is always a stable step. Similar to an HTTP GET request, it can always retry the request until getting what it wants. Parameters like "last message ID" can be used to minimize the data of content during retries.
+This is always a stable step. Similar to an HTTP GET request, it can always retry the request until getting what it wants. Parameters like “last message ID” can be used to minimize the data of content during retries.
 
 
 ## Dealing errors in ETM
@@ -30,7 +30,7 @@ Below is a simplified flow of ETM message delivery.
 
 Error could occur in one or more of the following scenarios:
 ### 2.1.1. Receive message
-Due to the limitation of Telegram Bot API, each message can only be retrieved once. There are no way to request for past messages. Therefore, in some cases, ETM might not even know if a message came, despite the user may see the message has been "successfully sent". 
+Due to the limitation of Telegram Bot API, each message can only be retrieved once. There are no way to request for past messages. Therefore, in some cases, ETM might not even know if a message came, despite the user may see the message has been “successfully sent”. 
 
 ### 2.1.2. Verify and transform message
 In the case that ETM has to reject message, it can only inform the user by replying the user with a new message informing the failure of delivery. (see 2.2.3 for failure case)
@@ -51,7 +51,7 @@ This is another crucial scenario in the entire message process. It is (almost) t
 1. **Retry for a fixed number of times**  
    This would not work in some cases. As in the case of internet disruption, all of the consecutive requests would fail until giving up, leading to a misdelivery.
 2. **Retry indefinitely**  
-   This would work in some cases. However, some users have reported that the same message was flooded to him when "retry indefinitely" strategy is used. This is potentially caused by incomplete response from the server, which has resulted in a detection of failure, despite the message is successfully sent to the server. Furthermore, there is no API from Telegram that can allow a bot to double-check if a previous message is successfully sent.
+   This would work in some cases. However, some users have reported that the same message was flooded to him when “retry indefinitely” strategy is used. This is potentially caused by incomplete response from the server, which has resulted in a detection of failure, despite the message is successfully sent to the server. Furthermore, there is no API from Telegram that can allow a bot to double-check if a previous message is successfully sent.
 
 ---
 
