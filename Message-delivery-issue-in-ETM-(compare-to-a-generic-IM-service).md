@@ -8,7 +8,7 @@ Below is a simplified flow of message delivery in a generic IM.
 Diagram source on GitHub Gist: https://gist.github.com/blueset/bbace3f24890d3e4784658cd5e4262d6
 -->
 
-![Figure 0](http://www.plantuml.com/plantuml/proxy?cache-no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/92af0e09274bbf75ec8fdd09f9f82d005e96c4a7/fig0.puml)
+![Figure 0](http://www.plantuml.com/plantuml/proxy?cache-no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/fig0.puml)
 
 Error could occur in one or more of the following scenarios:
 
@@ -36,7 +36,7 @@ Below is a simplified flow of ETM message delivery.
 Diagram source on GitHub Gist: https://gist.github.com/blueset/bbace3f24890d3e4784658cd5e4262d6
 -->
 
-![Figure 1](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/92af0e09274bbf75ec8fdd09f9f82d005e96c4a7/fig1.puml)
+![Figure 1](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/fig1.puml)
 
 Error could occur in one or more of the following scenarios:
 ### 2.1.1. Receive message
