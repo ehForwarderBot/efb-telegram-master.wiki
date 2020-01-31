@@ -8,7 +8,7 @@ Below is a simplified flow of message delivery in a generic IM.
 Diagram source on GitHub Gist: https://gist.github.com/blueset/bbace3f24890d3e4784658cd5e4262d6
 -->
 
-![Figure 0](http://www.plantuml.com/plantuml/proxy?cache-no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/fig0.puml)
+![Figure 0](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/fig0.puml)
 
 Error could occur in one or more of the following scenarios:
 
