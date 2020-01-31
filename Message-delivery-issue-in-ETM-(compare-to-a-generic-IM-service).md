@@ -3,7 +3,12 @@ Different from how usually an IM would work, ETM strongly rely on Telegram Bot p
 ## Dealing errors in a generic IM (example)
 Below is a simplified flow of message delivery in a generic IM.
 
-![ETM-0](https://user-images.githubusercontent.com/553831/56454661-bdf9ff80-6397-11e9-8122-18863b9e0622.png)
+<!-- ![ETM-0](https://user-images.githubusercontent.com/553831/56454661-bdf9ff80-6397-11e9-8122-18863b9e0622.png) -->
+<!-- 
+Diagram source on GitHub Gist: https://gist.github.com/blueset/bbace3f24890d3e4784658cd5e4262d6
+-->
+
+![Figure 0](http://www.plantuml.com/plantuml/proxy?cache-no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/770afbe188e28e36d86a3719b633395d5b0e6010/fig0.puml)
 
 Error could occur in one or more of the following scenarios:
 
@@ -26,7 +31,12 @@ This is always a stable step. Similar to an HTTP GET request, it can always retr
 ## Dealing errors in ETM
 Below is a simplified flow of ETM message delivery.
 
-![ETM-1](https://user-images.githubusercontent.com/553831/56455230-1ed90600-639f-11e9-907e-cecdc999f654.png)
+<!-- ![ETM-1](https://user-images.githubusercontent.com/553831/56455230-1ed90600-639f-11e9-907e-cecdc999f654.png) -->
+<!-- 
+Diagram source on GitHub Gist: https://gist.github.com/blueset/bbace3f24890d3e4784658cd5e4262d6
+-->
+
+![Figure 0](http://www.plantuml.com/plantuml/proxy?cache=no&fmt=svg&src=https://gist.githubusercontent.com/blueset/bbace3f24890d3e4784658cd5e4262d6/raw/770afbe188e28e36d86a3719b633395d5b0e6010/fig1.puml)
 
 Error could occur in one or more of the following scenarios:
 ### 2.1.1. Receive message
