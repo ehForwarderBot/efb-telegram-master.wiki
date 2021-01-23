@@ -46,7 +46,7 @@ If the bot is configured like this in Python...
 
 ```python
 updater.start_webhook(listen='127.0.0.1', port=5000, url_path='TOKEN')
-updater.bot.set_webhook(webhook_url='https://bot1.example.com/TOKEN',
+updater.bot.set_webhook(url='https://bot1.example.com/TOKEN',
                         certificate=open('/home/username/cert_bot1.pem', 'rb'))
 ```
 
@@ -55,7 +55,7 @@ It can be configured like this in ETM...
 ```yaml
 webhook:
     set_webhook:
-        webhook_url: https://bot1.example.com/TOKEN
+        url: https://bot1.example.com/TOKEN
         certificate: /home/username/cert_bot1.pem
     start_webhook:
         listen: 127.0.0.1
