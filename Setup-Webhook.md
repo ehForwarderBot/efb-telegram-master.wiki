@@ -1,4 +1,4 @@
-> Written for EFB Telegram Master 2.0.0b18
+> Written for EFB Telegram Master 2.2.4
 
 ETM 2.x now supports using webhook to power your Telegram bot instead of polling.
 
@@ -45,19 +45,18 @@ webhook:
 If the bot is configured like this in Python...
 
 ```python
-updater.start_webhook(listen='127.0.0.1', port=5000, url_path='TOKEN')
-updater.bot.set_webhook(url='https://bot1.example.com/TOKEN',
-                        certificate=open('/home/username/cert_bot1.pem', 'rb'))
+updater.start_webhook(listen='127.0.0.1', port=5000, url_path='TOKEN',
+                      webhook_url ='https://bot1.example.com/TOKEN',
+                      cert=open('/home/username/cert_bot1.pem', 'rb'))
 ```
 
 It can be configured like this in ETM...
 
 ```yaml
 webhook:
-    set_webhook:
-        url: https://bot1.example.com/TOKEN
-        certificate: /home/username/cert_bot1.pem
     start_webhook:
+        webhook_url: https://bot1.example.com/TOKEN
+        cert: /home/username/cert_bot1.pem
         listen: 127.0.0.1
         port: 5000
         url_path: TOKEN
